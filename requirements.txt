@@ -1,0 +1,20 @@
+# Core data processing
+pandas==2.2.2
+numpy==1.26.4
+
+# Kaggle API (data extraction)
+kaggle==1.6.14
+
+# Database connectivity (SQL Server)
+pyodbc==5.1.0
+sqlalchemy==2.0.30
+
+# Optional: Jupyter for notebooks
+notebook==7.2.0
+
+# Optional: Data visualization (if needed)
+matplotlib==3.9.0
+seaborn==0.13.2
+
+# Environment variable management (optional but recommended)
+python-dotenv==1.0.1
